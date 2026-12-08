@@ -1,0 +1,7 @@
+mediapipe==0.10.32
+opencv-contrib-python==4.11.0.86
+numpy==1.26.4
+pygame==2.6.1
+PyOpenGL==3.1.10
+rubik-solver-py==0.1.1
+pytest==8.4.2
